@@ -8,5 +8,7 @@ Carlos Antonio Miranda Filho <carlosantonio_miranda@hotmail.com>
 
 == Introdução
 
-Páginas simples para falar de livros lidos e as impressões que me passaram
+Páginas simples para falar de livros lidos e as impressões que me passaram.
+
+* link:caderno_proibido.adoc[Caderno Proibido (Alba de Céspedes)]
 
